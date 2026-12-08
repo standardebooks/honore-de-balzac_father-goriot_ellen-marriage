@@ -36,18 +36,18 @@
 		<meta property="title-type" refines="#title-collection">collection</meta>
 		<meta property="file-as" refines="#title-collection">Human Comedy, The</meta>
 		<dc:subject id="subject-1">Fathers and daughters--Fiction</dc:subject>
-		<dc:subject id="subject-2">Paris (France)--Fiction</dc:subject>
-		<dc:subject id="subject-3">French fiction--Translations into English</dc:subject>
-		<dc:subject id="subject-4">Older men--Fiction</dc:subject>
-		<dc:subject id="subject-5">France--History--Louis XVIII, 1814-1824--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008103515</meta>
+		<dc:subject id="subject-2">Paris (France)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008109262</meta>
+		<dc:subject id="subject-3">French fiction--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Older men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008108621</meta>
+		<dc:subject id="subject-5">France--History--Louis XVIII, 1814-1824--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
